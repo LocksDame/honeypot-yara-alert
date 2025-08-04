@@ -27,7 +27,7 @@ do
 
 
         # E-mail opció (csak ha be van állítva mailutils)
-EMAIL ="locksdame@locksdame.com"
+EMAIL ="valami@gmail.com"
 
         {
   echo "Subject: YARA ALERT – Honeypot"
@@ -35,7 +35,7 @@ EMAIL ="locksdame@locksdame.com"
   echo "To: $EMAIL"
   echo
   cat /tmp/yara_result.txt
-} | msmtp predator.aj300@gmail.com
+} | msmtp valami@gmail.com
 
     elif [ -s /tmp/yara_error.txt ]; then
         echo "[x] YARA hiba: $(date)" >> "$LOGFILE"
