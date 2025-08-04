@@ -1,9 +1,10 @@
-# YARA Honeypot Alert
+# hacking-lab-setup 🧪
 
-Ez az almappa egy teljesen működő honeypot figyelő rendszer, ami:
-- YARA szabályokat futtat új fájlokra
-- Naplózza az eseményeket
-- Brevo SMTP-vel küld riasztást
-- Lokálisan popup és wall figyelmeztetést ad
+Ez a repository különböző biztonsági tesztelő és elemző laborokat tartalmaz.
 
-Ez a rendszer a `hacking-lab-setup` részeként működik, hogy biztonsági detekciós és monitoring laboratóriumot építsünk.
+## Tartalom:
+
+- [`yara-honeypot-alert`](./yara-honeypot-alert): Valós idejű YARA-alapú honeypot figyelő rendszer
+- [`osint-lab`](./osint-lab): OSINT-eszközök és szkriptek
+- [`network-threat-detector`](./network-threat-detector): Hálózati fenyegetésészlelés
+
